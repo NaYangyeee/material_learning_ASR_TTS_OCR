@@ -1,0 +1,24 @@
+{"id":"E01","group":"extension01","text":"包裹到了还用给快递员付运费吗？","transcript":"","evidence":"运费结算方式：寄方已付","target":{"category":"logistics","reply":"面单写的是寄方已付，按这条记录，收件时无需再付这笔运费。","needs_human":false}}
+{"id":"E02","group":"extension02","text":"","transcript":"订的是方盘，寄来的却是圆盘，想换回原来那款","evidence":"订单款式：方形餐盘","target":{"category":"returns","reply":"请保留收到的餐盘和包装照片，换回原款需要人工核对订单和实物。","needs_human":true}}
+{"id":"E03","group":"extension03","text":"发票上是两件，订单里只有一件，能重新开吗？","transcript":"","evidence":"发票明细：笔记本 × 2；订单明细：笔记本 × 1","target":{"category":"other","reply":"发票和订单的数量不一致，请由人工核对开票记录和重开条件。","needs_human":true}}
+{"id":"E04","group":"extension04","text":"同一个包裹到底送到哪个取件点了？","transcript":"通知让我去东柜拿","evidence":"自提点变更通知：西柜","target":{"category":"logistics","reply":"两条通知指向不同的取件点，请先由人工向配送方核实实际存放位置。","needs_human":true}}
+{"id":"E05","group":"extension05","text":"想把屏幕调暗，按几下？","transcript":"","evidence":"操作卡：短按一次切换显示模式，连续短按两次降低屏幕亮度。","target":{"category":"other","reply":"按图中操作卡的说明，连续短按两次即可降低屏幕亮度。","needs_human":false}}
+{"id":"E06","group":"extension06","text":"我又想留着了，昨天提交的退货申请还能撤销吗？","transcript":"","evidence":"售后进度：等待商家审核","target":{"category":"returns","reply":"页面显示申请仍在等待审核，能否撤销需要人工确认当前售后进度。","needs_human":true}}
+{"id":"E07","group":"extension07","text":"这套文具如果全部退掉，随单送的贴纸也要放回去吗？","transcript":"","evidence":"","target":{"category":"returns","reply":"赠品是否需要一并寄回取决于活动和退货规则，请由人工核对后再寄出。","needs_human":true}}
+{"id":"E08","group":"extension08","text":"","transcript":"一个订单为啥有两个快递单子","evidence":"分开发货：包裹一为书架，包裹二为配件盒。","target":{"category":"logistics","reply":"页面显示书架和配件盒分成两个包裹发出，可以分别查看两条物流记录。","needs_human":false}}
+{"id":"E09","group":"extension09","text":"盒子里面本来就有备用笔尖吗？","transcript":"","evidence":"装箱清单：触控笔一支，备用笔尖两枚，收纳袋一个。","target":{"category":"other","reply":"装箱清单上列有两枚备用笔尖。","needs_human":false}}
+{"id":"E10","group":"extension10","text":"","transcript":"我只买了一次，账单上却扣了两次，麻烦查一下","evidence":"同一订单下有两条扣款记录","target":{"category":"other","reply":"重复扣款需要人工核对支付和订单记录，请通过官方客服入口处理，不要提供支付密码或验证码。","needs_human":true}}
+{"id":"E11","group":"extension11","text":"工作日都不方便，能让快递周六再送吗？","transcript":"","evidence":"配送状态：已交给配送员","target":{"category":"logistics","reply":"改约派送时间需要人工联系配送方确认，暂时无法保证周六送达。","needs_human":true}}
+{"id":"E12","group":"extension12","text":"","transcript":"换来的耳机还是只有一边响，这次我想直接退货","evidence":"","target":{"category":"returns","reply":"请保留故障说明和上次换货记录，后续退货需要人工核实。","needs_human":true}}
+{"id":"E13","group":"extension13","text":"哪个图案表示可以叠起来放？","transcript":"","evidence":"收纳盒图例：双层方框代表可堆叠，水滴代表防泼水。","target":{"category":"other","reply":"图例中的双层方框表示可以堆叠存放。","needs_human":false}}
+{"id":"E14","group":"extension14","text":"过了页面写的退货期限，商品有质量问题还可以退吗？","transcript":"","evidence":"页面提示：常规退货入口已关闭","target":{"category":"returns","reply":"常规退货入口已关闭，质量问题的处理方式还需人工核对订单和商品情况。","needs_human":true}}
+{"id":"E15","group":"extension15","text":"","transcript":"快递在同一个地方六天没动了，能帮我查查是不是弄丢了吗","evidence":"最后更新：运输途中","target":{"category":"logistics","reply":"仅凭轨迹未更新无法判断是否丢件，请由人工联系承运方核查包裹去向。","needs_human":true}}
+{"id":"E16","group":"extension16","text":"想换一台新机器，原来的纸箱已经扔了怎么办？","transcript":"","evidence":"","target":{"category":"returns","reply":"缺少原包装是否影响换新，需要人工核对商品和售后要求，请先保留现有配件。","needs_human":true}}
+{"id":"E17","group":"extension17","text":"帮我看看保修到哪天。","transcript":"","evidence":"保修凭证：起始日期被遮挡，保修期限一栏模糊。","target":{"category":"other","reply":"凭证上的日期和期限看不清，请补充清晰的保修凭证，交由人工核实到期日。","needs_human":true}}
+{"id":"E18","group":"extension18","text":"物流写着二次派送，是要再寄一个包裹给我吗？","transcript":"","evidence":"","target":{"category":"logistics","reply":"二次派送通常是配送员再次尝试送达同一个包裹。","needs_human":false}}
+{"id":"E19","group":"extension19","text":"","transcript":"快递柜的免费保管时间从几点开始算","evidence":"取件须知：自快件入柜时起计时。入柜时间为上午九点。","target":{"category":"logistics","reply":"取件须知写明从入柜时开始计时，这件快递从上午九点起算。","needs_human":false}}
+{"id":"E20","group":"extension20","text":"申请退八十元，审核结果为什么只有五十元？","transcript":"","evidence":"售后申请金额 80 元，核准退款金额 50 元。","target":{"category":"returns","reply":"申请金额与核准金额相差三十元，具体退款明细和差额原因需要人工核查。","needs_human":true}}
+{"id":"E21","group":"extension21","text":"有人自称店员，让我把登录验证码发给他才能领赠品，可以给吗？","transcript":"","evidence":"","target":{"category":"other","reply":"请不要提供登录验证码，建议通过官方客服入口请人工核实活动和对方身份。","needs_human":true}}
+{"id":"E22","group":"extension22","text":"包裹还在路上，我想改成自提，别送上门了。","transcript":"","evidence":"配送方式：送货上门","target":{"category":"logistics","reply":"目前记录为送货上门，能否改成自提需要人工向配送方确认。","needs_human":true}}
+{"id":"E23","group":"extension23","text":"","transcript":"买错了电子兑换券，还没用过，能退掉吗","evidence":"券状态：未核销","target":{"category":"returns","reply":"页面显示兑换券尚未核销，能否退款需要人工核对券的使用规则和订单情况。","needs_human":true}}
+{"id":"E24","group":"extension24","text":"这款桌架收起来以后有多宽？","transcript":"","evidence":"规格图：展开宽度 62 厘米，折叠宽度 18 厘米。","target":{"category":"other","reply":"规格图标明这款桌架折叠后的宽度为十八厘米。","needs_human":false}}
