@@ -1,0 +1,31 @@
+{
+  "repo": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "weights_sha256": "74dea5904032e5ae99a2e0eef5179e6ac0f1dedc3ab0c7c2a5d4d387c843203e",
+  "python": "3.12.16",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.55.4",
+  "pillow": "13.0.0",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda": "12.8",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "do_sample": false,
+  "max_new_tokens": 80,
+  "image": "waybill.png",
+  "image_size": [
+    880,
+    394
+  ],
+  "image_sha256": "c1b6b43947d205551c90eb21b4146a69e94723f2fd6e5dd6968431a72290e7e3",
+  "prompt": "Read the shipping label. Copy all the alphanumeric identifiers exactly as printed, including hyphens and leading zeros. Write the two identifiers on separate lines, top to bottom.",
+  "input_tokens": 641,
+  "output_tokens": 18,
+  "answer": " \n# DEMO-001 SHOP-016",
+  "exact_ordered_ids": false,
+  "model_load_s": 4.8851,
+  "preprocess_s": 0.3304,
+  "first_generation_s": 2.04,
+  "torch_peak_allocated_MiB": 750.27,
+  "torch_peak_reserved_MiB": 874.0
+}
