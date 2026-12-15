@@ -1,0 +1,26 @@
+.env
+*.env
+!deploy/small.env
+.venv*/
+__pycache__/
+*.pyc
+models/
+runs/
+*.wav
+!demos/sample.wav
+before.jsonl
+after.jsonl
+*.log
+.cache/
+*.safetensors
+*.bin
+training/*.meta.json
+training/v-*.jsonl
+training/practice.jsonl
+training/cached.jsonl
+training/environment.txt
+## Measured classroom artifacts only
+!real8g/results/gw1/reply.wav
+!real8g/results/fit1/before.jsonl
+!real8g/results/fit1/after.jsonl
+!real8g/results/fit1/lora/adapter_model.safetensors

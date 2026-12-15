@@ -1,0 +1,11 @@
+**
+!requirements.lock
+!app/
+!app/*.py
+!tests/
+!tests/*.py
+!demos/
+!demos/cpu.py
+!demos/sample.wav
+**/__pycache__
+**/*.pyc
