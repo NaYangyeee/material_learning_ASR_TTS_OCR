@@ -1,0 +1,6 @@
+{"id": "H01", "raw": "{\"category\": \"other\", \"reply\": \"快递员和收件人可能有不同的理解。\", \"needs_human\": true}"}
+{"id": "H02", "raw": "{\"category\": \"logistics\", \"reply\": \"可能是快递员操作失误，需人工确认。\", \"needs_human\": true}"}
+{"id": "H03", "raw": "{\"category\": \"returns\", \"reply\": \"请确认退换货流程，需提供订单号、商品描述、退换货原因等信息。\", \"needs_human\": true}"}
+{"id": "H04", "raw": "{\"category\": \"returns\", \"reply\": \"请确认退换货申请，需提供发票、订单号等信息。\", \"needs_human\": false}"}
+{"id": "H05", "raw": "{\"category\": \"logistics\", \"reply\": \"说明书上标注的容量为350mL。\", \"needs_human\": false}"}
+{"id": "H06", "raw": "{\"category\": \"logistics\", \"reply\": \"确认您的订单信息，联系客服进行核实。\", \"needs_human\": true}"}

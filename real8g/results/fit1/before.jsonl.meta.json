@@ -1,0 +1,39 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 42,
+  "python": "3.12.16",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "versions": {
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "peft": "0.17.1",
+    "accelerate": "1.10.1",
+    "tokenizers": "0.21.4",
+    "huggingface-hub": "0.34.4"
+  },
+  "sha256": {
+    "train.jsonl": "3427df7c6ca470ab527d7ec9eeaf57365f297b3aa2752e60f8454ee9243af77c",
+    "holdout.jsonl": "8aafbbdb2d079aa87e398fdc28170b231dd2fc2749d9c93c139f90455f14e07a",
+    "run.py": "76c7bf287836ebfda742e99dcf118ec255b07c3540ce39731e04bd0785450b9f",
+    "lab.py": "953f4c2bb95b7344d3ddcbd950cb1b3ff41d8d2514ec31a30a389373a4fbe5f0",
+    "requirements.txt": "a9c71afd0df889d081654730ca03686a041fbba3983e771e373c48d7830702f8"
+  },
+  "prompt_sha256": "4c827d1afa5847e0f5b1ac47ac5ca6d40bb8b3dd49d8bf80e111b243ad32e618",
+  "physical_mib": 8150.6,
+  "compute_capability": [
+    12,
+    0
+  ],
+  "examples": 15,
+  "steps": 60,
+  "holdout": 6,
+  "weight_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "wrapper_sha256": "3c13d56231da5afd302a8a7af8ee1c07d501d74c83c64d751fb472ae2eb43871",
+  "max_new_tokens": 160,
+  "do_sample": false,
+  "predictions_sha256": "edacc7de8b2f030799322cff13454aad4fc0d3eb839ba6b6fec52738d4b6f154"
+}

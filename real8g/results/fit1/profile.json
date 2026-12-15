@@ -1,0 +1,17 @@
+{
+  "before": {
+    "seconds": 6.229,
+    "peak_allocated_mib": 966.23,
+    "peak_reserved_mib": 1018.0
+  },
+  "sft": {
+    "seconds": 8.244,
+    "peak_allocated_mib": 1554.88,
+    "peak_reserved_mib": 3082.0
+  },
+  "after": {
+    "seconds": 6.594,
+    "peak_allocated_mib": 975.35,
+    "peak_reserved_mib": 1028.0
+  }
+}
