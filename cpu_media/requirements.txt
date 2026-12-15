@@ -1,0 +1,15 @@
+# Windows x86-64, CPython 3.12。用户可一次安装网关和本机 OCR 所需依赖。
+-r ../requirements.lock
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+flatbuffers==26.12.11
+protobuf==7.37.0
+packaging==26.4
+pyclipper==1.4.0
+PyYAML==6.0.4
+shapely==2.2.0
+six==1.17.0
+tqdm==4.70.1
+colorama==0.4.6
