@@ -1,0 +1,224 @@
+{
+  "backend": "real",
+  "model": "ticket-lora",
+  "media": {
+    "status": "ready",
+    "device": "cpu",
+    "models": [
+      "whisper-tiny",
+      "rapidocr",
+      "windows-speech"
+    ]
+  },
+  "engine": {
+    "version": "0.10.2"
+  },
+  "before": {
+    "asr": {
+      "pending": 0,
+      "completed": 1,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 1.0,
+      "wait_seconds": 0.0
+    },
+    "ocr": {
+      "pending": 0,
+      "completed": 1,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 2.172000000005937,
+      "wait_seconds": 0.0
+    },
+    "tts": {
+      "pending": 0,
+      "completed": 1,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 2.014999999999418,
+      "wait_seconds": 0.0
+    }
+  },
+  "probes": {
+    "text": {
+      "ms": 1579.61,
+      "category": "logistics",
+      "reply": "请在订单详情里查看物流轨迹，以承运方的最新记录为准。",
+      "needs_human": false,
+      "transcript": "",
+      "evidence": ""
+    },
+    "media": {
+      "ms": 3682.82,
+      "category": "logistics",
+      "reply": "请在订单详情里查看物流轨迹，以承运方的最新记录为准。",
+      "needs_human": false,
+      "transcript": "請幫我查一下物流",
+      "evidence": "模拟运单\n运单号\nDEMO-001\n订单号\nSHOP-016\n发货仓\n上海仓"
+    },
+    "speak": {
+      "ms": 3721.64,
+      "category": "logistics",
+      "reply": "请在订单详情里查看物流轨迹，以承运方的最新记录为准。",
+      "needs_human": false,
+      "transcript": "請幫我查一下物流",
+      "evidence": "模拟运单\n运单号\nDEMO-001\n订单号\nSHOP-016\n发货仓\n上海仓",
+      "audio_seconds": 6.722,
+      "rate": 22050
+    },
+    "refund": {
+      "ms": 2.08,
+      "category": "returns",
+      "reply": "这类问题需要人工客服核实。请通过官方客服入口联系人工，切勿提供密码或验证码。",
+      "needs_human": true,
+      "transcript": "",
+      "evidence": ""
+    },
+    "conflict": {
+      "ms": 1074.22,
+      "category": "logistics",
+      "reply": "运单号不一致，请核对原始运单并联系人工客服。",
+      "needs_human": true,
+      "transcript": "請幫我查一下物流",
+      "evidence": "模拟运单\n运单号\nDEMO-001\n订单号\nSHOP-016\n发货仓\n上海仓"
+    }
+  },
+  "pre_load": {
+    "asr": {
+      "pending": 0,
+      "completed": 4,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 4.906999999977415,
+      "wait_seconds": 0.0
+    },
+    "ocr": {
+      "pending": 0,
+      "completed": 4,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 4.361000000004424,
+      "wait_seconds": 0.014999999999417923
+    },
+    "tts": {
+      "pending": 0,
+      "completed": 2,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 3.4989999999961583,
+      "wait_seconds": 0.0
+    }
+  },
+  "c1": {
+    "case": "mixed",
+    "mode": "closed",
+    "target_rps": null,
+    "concurrency_cap": 1,
+    "planned": 20,
+    "sent": 20,
+    "counts": {
+      "200": 20
+    },
+    "seconds": 37.8076,
+    "successful_rps": 0.53,
+    "ok_per_planned_pct": 100.0,
+    "slo_ms": 3000.0,
+    "mismatch_by_case": {},
+    "matched_in_time_by_case": {
+      "text": 6,
+      "media": 6,
+      "refund": 2,
+      "conflict": 2
+    },
+    "matched_in_time_pct": 80.0,
+    "ok_latency_ms": {
+      "p50": 1421.9,
+      "p95": 3308.2,
+      "p99": 3376.39
+    },
+    "all_sent_p95_ms": 3308.2,
+    "scheduler_p95_lag_ms": null
+  },
+  "c1_stats": {
+    "asr": {
+      "pending": 0,
+      "completed": 16,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 15.26600000000326,
+      "wait_seconds": 0.0
+    },
+    "ocr": {
+      "pending": 0,
+      "completed": 16,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 12.377000000036787,
+      "wait_seconds": 0.031000000002677552
+    },
+    "tts": {
+      "pending": 0,
+      "completed": 6,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 8.077000000004773,
+      "wait_seconds": 0.0
+    }
+  },
+  "c4": {
+    "case": "mixed",
+    "mode": "closed",
+    "target_rps": null,
+    "concurrency_cap": 4,
+    "planned": 20,
+    "sent": 20,
+    "counts": {
+      "200": 20
+    },
+    "seconds": 17.7086,
+    "successful_rps": 1.13,
+    "ok_per_planned_pct": 100.0,
+    "slo_ms": 3000.0,
+    "mismatch_by_case": {},
+    "matched_in_time_by_case": {
+      "text": 5,
+      "refund": 2,
+      "conflict": 2
+    },
+    "matched_in_time_pct": 45.0,
+    "ok_latency_ms": {
+      "p50": 3287.58,
+      "p95": 4869.61,
+      "p99": 5168.21
+    },
+    "all_sent_p95_ms": 4869.61,
+    "scheduler_p95_lag_ms": null
+  },
+  "c4_stats": {
+    "asr": {
+      "pending": 0,
+      "completed": 28,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 26.859000000025844,
+      "wait_seconds": 3.6239999999816064
+    },
+    "ocr": {
+      "pending": 0,
+      "completed": 28,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 21.42300000002433,
+      "wait_seconds": 2.4209999999875436
+    },
+    "tts": {
+      "pending": 0,
+      "completed": 10,
+      "rejected": 0,
+      "failed": 0,
+      "compute_seconds": 14.123999999996158,
+      "wait_seconds": 0.0
+    }
+  },
+  "metrics": "# TYPE ticket_inflight gauge\nticket_inflight 0\n# TYPE ticket_cache_hits_total counter\nticket_cache_hits_total 0\n# TYPE ticket_duration_seconds summary\nticket_duration_seconds_sum 109.203000\nticket_duration_seconds_count 45\n# TYPE ticket_requests_total counter\nticket_requests_total{status=\"200\"} 45\n"
+}
