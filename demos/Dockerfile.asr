@@ -1,0 +1,7 @@
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+ENV PYTHONDONTWRITEBYTECODE=1 PIP_DISABLE_PIP_VERSION_CHECK=1
+WORKDIR /demo
+RUN python -m pip install --no-cache-dir --only-binary=:all: faster-whisper==1.2.1 "huggingface-hub>=0.21,<1" "av==14.2.0" "ctranslate2==4.6.0" && python -m pip check
+COPY demos/cpu.py demos/sample.wav ./
+USER 10001:10001
+ENTRYPOINT ["python", "cpu.py", "asr", "--model", "/model"]
