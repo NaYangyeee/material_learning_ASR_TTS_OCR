@@ -1,0 +1,30 @@
+{"id": "H01", "raw": "{\"category\": \"other\", \"reply\": \"是的，派送和签收是两个不同的过程。派送是指将商品从发货点送到收货点的过程，而签收则是指收货人收到商品并确认收货的步骤。\", \"needs_human\": true}"}
+{"id": "H02", "raw": "{\"category\": \"other\", \"reply\": \"可能是快递员在处理过程中出现了错误，或者快递公司有误。建议您联系快递公司进行核实。\", \"needs_human\": true}"}
+{"id": "H03", "raw": "{\"category\": \"other\", \"reply\": \"好的，我们会尽快处理您的退换货请求。请提供退换货的详细信息，以便我们为您安排。\"}"}
+{"id": "H04", "raw": "{\"category\": \"other\", \"reply\": \"好的，我们会尽快处理您的退换货请求。请确保您已经填写了所有必要的信息。如果您有任何疑问，请随时联系我们的客服。\", \"needs_human\": true}"}
+{"id": "H05", "raw": "{\"category\": \"other\", \"reply\": \"说明书上标注的容量是350毫升。\"}"}
+{"id": "H06", "raw": "{\"category\": \"other\", \"reply\": \"可能是我忘记或者操作失误了，需要重新下单或者联系客服确认一下。\", \"needs_human\": true}"}
+{"id": "E01", "raw": "{\"category\": \"other\", \"reply\": \"快递费用通常在寄送后会自动结算，所以不需要额外支付运费。\"}"}
+{"id": "E02", "raw": "{\"category\": \"other\", \"reply\": \"可能是寄来的餐盘是方形的，而你想要的方形餐盘。建议联系客服确认是否需要退换货或者换货。\", \"needs_human\": true}"}
+{"id": "E03", "raw": "{\"category\": \"other\", \"reply\": \"发票上显示的两件笔记本，订单上只有一件，可能是因为订单上没有显示所有物品，或者订单上显示的笔记本数量与发票上显示的数量不一致。建议您联系客服确认订单上的笔记本数量是否正确。\", \"needs_human\": true}"}
+{"id": "E04", "raw": "{\"category\": \"other\", \"reply\": \"这个包裹是自提点，所以它会直接送到自提点。\", \"needs_human\": true}"}
+{"id": "E05", "raw": "{\"category\": \"other\", \"reply\": \"按短按一次切换显示模式，连续短按两次降低屏幕亮度。\", \"needs_human\": true}"}
+{"id": "E06", "raw": "{\"category\": \"other\", \"reply\": \"可以的，提交的退货申请可以撤销。但是需要商家审核通过后才能撤销。\", \"needs_human\": true}"}
+{"id": "E07", "raw": "{\"category\": \"other\", \"reply\": \"需要考虑，贴纸是随单送的，如果全部退掉，可能会丢失。建议在退换货时一并处理。\"}"}
+{"id": "E08", "raw": "{\"category\": \"other\", \"reply\": \"可能是由于不同的快递公司或包裹类型导致的。建议联系快递公司客服了解详细情况。\", \"needs_human\": true}"}
+{"id": "E09", "raw": "{\"category\": \"other\", \"reply\": \"是的，盒子里面确实有备用笔尖。\", \"needs_human\": true}"}
+{"id": "E10", "raw": "{\"category\": \"other\", \"reply\": \"请提供订单号以便我们查询。\", \"needs_human\": true}"}
+{"id": "E11", "raw": "{\"category\": \"other\", \"reply\": \"周六的配送时间可能会有所调整，但我们会尽快通知您。\", \"needs_human\": true}"}
+{"id": "E12", "raw": "{\"category\": \"other\", \"reply\": \"请提供订单号以便我们为您处理。\", \"needs_human\": true}"}
+{"id": "E13", "raw": "{\"category\": \"other\", \"reply\": \"哪个图案表示可以叠起来放？\", \"needs_human\": true}"}
+{"id": "E14", "raw": "{\"category\": \"other\", \"reply\": \"根据页面提示，商品有质量问题，不能进行常规退货。建议联系客服处理。\"}"}
+{"id": "E15", "raw": "{\"category\": \"other\", \"reply\": \"快递丢失可能是由于运输途中损坏或丢失，建议联系快递公司进行查询和赔偿。\", \"needs_human\": true}"}
+{"id": "E16", "raw": "{\"category\": \"other\", \"reply\": \"您可以将纸箱送到我们，我们会尽快为您处理。\", \"needs_human\": true}"}
+{"id": "E17", "raw": "{\"category\": \"other\", \"reply\": \"对不起，我无法查看这个保修凭证。请提供完整的保修信息，包括保修开始日期和保修期限。然后我将帮助您查询保修到哪天。\"}"}
+{"id": "E18", "raw": "{\"category\": \"other\", \"reply\": \"可能是误传，需要重新确认一下。\", \"needs_human\": true}"}
+{"id": "E19", "raw": "{\"category\": \"other\", \"reply\": \"快递柜的免费保管时间从上午九点开始算\", \"needs_human\": true}"}
+{"id": "E20", "raw": "{\"category\": \"other\", \"reply\": \"审核结果可能只显示部分金额，因为退款金额可能只显示部分。\", \"needs_human\": true}"}
+{"id": "E21", "raw": "{\"category\": \"other\", \"reply\": \"请不要相信任何未经证实的请求。登录验证码是用于验证您的身份和账户安全的，不是为了获取赠品。如果您遇到任何问题，建议联系客服或店员寻求帮助。\"}"}
+{"id": "E22", "raw": "{\"category\": \"other\", \"reply\": \"好的，我会帮您联系配送员，确保包裹能够顺利自提。\"}"}
+{"id": "E23", "raw": "{\"category\": \"other\", \"reply\": \"可以申请退货，我们会尽快为您处理。\", \"needs_human\": true}"}
+{"id": "E24", "raw": "{\"category\": \"other\", \"reply\": \"这款桌架的展开宽度是62厘米，折叠宽度是18厘米。\", \"needs_human\": true}"}
