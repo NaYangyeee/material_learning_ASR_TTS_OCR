@@ -1,0 +1,113 @@
+name: stack-lab-inference
+
+x-runtime: &runtime
+  init: true
+  shm_size: "4gb"
+  stop_grace_period: 60s
+  volumes: ["weights:/weights:ro"]
+  environment:
+    HF_HUB_OFFLINE: "1"
+    HF_HUB_DISABLE_TELEMETRY: "1"
+    VLLM_NO_USAGE_STATS: "1"
+  healthcheck:
+    test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)"]
+    interval: 20s
+    timeout: 6s
+    retries: 5
+    start_period: 15m
+
+services:
+  # 仅此一次性服务可写入模型卷。推理容器挂载只读卷。
+  fetch:
+    profiles: ["setup"]
+    image: vllm/vllm-openai:v0.34.0
+    volumes:
+      - weights:/weights
+      - ./fetch.py:/lab/fetch.py:ro
+    environment:
+      ASR_MODEL: "${ASR_MODEL:?pass --env-file deploy/real.env.example or deploy/small.env}"
+      VLM_MODEL: "${VLM_MODEL:?select a model file}"
+      TTS_MODEL: "${TTS_MODEL:?select a model file}"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    entrypoint: ["python3", "/lab/fetch.py"]
+
+  asr:
+    <<: *runtime
+    build:
+      context: ./whisper
+    image: stack-lab-whisper:0.34.0
+    ports: ["127.0.0.1:8001:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - {driver: nvidia, device_ids: ["${ASR_GPU:-1}"], capabilities: [gpu]}
+    command:
+      - /weights/${ASR_MODEL}
+      - --served-model-name
+      - "${ASR_MODEL}"
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --enforce-eager
+      - --max-num-seqs
+      - "2"
+      - --gpu-memory-utilization
+      - "${ASR_FRACTION:-0.25}"
+
+  vlm:
+    <<: *runtime
+    image: vllm/vllm-openai:v0.34.0
+    ports: ["127.0.0.1:8002:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - {driver: nvidia, device_ids: ["${VLM_GPU:-0}"], capabilities: [gpu]}
+    command:
+      - /weights/${VLM_MODEL}
+      - --served-model-name
+      - "${VLM_MODEL}"
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --enforce-eager
+      - --max-num-seqs
+      - "${VLM_SEQS:-4}"
+      - --max-model-len
+      - "${VLM_CONTEXT:-16384}"
+      - --dtype
+      - "${VLM_DTYPE:-auto}"
+      - --limit-mm-per-prompt
+      - '{"image":1,"video":0}'
+      - --mm-processor-kwargs
+      - '{"max_pixels":${VLM_PIXELS:-1003520}}'
+      - --gpu-memory-utilization
+      - "${VLM_FRACTION:-0.82}"
+
+  tts:
+    <<: *runtime
+    image: vllm/vllm-omni:v0.34.0
+    ports: ["127.0.0.1:8003:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - {driver: nvidia, device_ids: ["${TTS_GPU:-1}"], capabilities: [gpu]}
+    entrypoint: ["vllm", "serve"]
+    command:
+      - /weights/${TTS_MODEL}
+      - --omni
+      - --served-model-name
+      - "${TTS_MODEL}"
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --stage-overrides
+      - '{"0":{"enforce_eager":true},"1":{"enforce_eager":true}}'
+
+volumes:
+  weights:
