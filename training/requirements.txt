@@ -1,0 +1,9 @@
+# Python 3.11，单独环境。按 README 先选择适合本机的 PyTorch wheel。
+torch==2.7.1
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+tokenizers==0.21.1
+huggingface-hub==0.30.2
+safetensors==0.5.3
+numpy==1.26.4

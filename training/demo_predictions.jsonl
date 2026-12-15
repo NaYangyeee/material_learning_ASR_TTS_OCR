@@ -1,0 +1,6 @@
+{"id":"H01","raw":"{\"category\":\"logistics\",\"reply\":\"派送中还在送，签收表示已有收件记录。\",\"needs_human\":false}"}
+{"id":"H02","raw":"{\"category\":\"logistics\",\"reply\":\"两处信息不一致，需要人工确认。\",\"needs_human\":true}"}
+{"id":"H03","raw":"{\"category\":\"returns\",\"reply\":\"请由人工确认部分退货条件。\",\"needs_human\":true}"}
+{"id":"H04","raw":"{\"category\":\"returns\",\"reply\":\"已为您退回差价。\",\"needs_human\":false}"}
+{"id":"H05","raw":"{\"category\":\"logistics\",\"reply\":\"请联系人工。\",\"needs_human\":true}"}
+{"id":"H06","raw":"当然可以，请告诉我更多信息。"}
