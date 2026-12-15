@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="527" viewBox="0 0 1400 527" font-family="Arial, Helvetica, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">真实工单如何流经 CPU 和 GPU</title>
+<desc id="desc">FastAPI 接收工单，CPU 并行转写和读图。先检查退款和证据冲突。普通请求交由 GPU 上的文本模型分类，风险请求直接给出人工复核提示。网关校验结果后返回模板，也可按需合成语音。</desc>
+<defs>
+<linearGradient id="panel" x2="1" y2=".48"><stop stop-color="#0b2330"/><stop offset="1" stop-color="#103638"/></linearGradient>
+<marker id="normal" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#7acdb7"/></marker>
+<marker id="warning" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#f5b36c"/></marker>
+</defs>
+<rect width="1400" height="527" rx="25" fill="url(#panel)"/>
+<g fill="#97eacd"><rect x="43" y="37" width="26" height="26" rx="6" transform="rotate(-15 56 50)"/><path d="M52 43l9 6-9 7" fill="none" stroke="#183a41" stroke-width="3"/></g>
+<text x="91" y="62" fill="#f6fffb" font-size="35" font-weight="750" >FastAPI</text>
+<text x="251" y="61" fill="#86efc5" font-size="26" font-weight="600" font-family="Consolas, Menlo, monospace">POST /v1/tickets</text>
+<text x="1353" y="59" fill="#c3e3df" font-size="24" font-weight="500" text-anchor="end">鉴权　·　限流　·　幂等　·　超时</text>
+<path d="M42 99H1357" fill="none" stroke="#33716c" stroke-width="1.7" />
+<rect x="40" y="136" width="258" height="141" rx="18" fill="#15364b" stroke="#3d7b9a" stroke-width="1.8"/>
+<text x="169" y="170" fill="#96d6ff" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">CPU  /  ASR</text>
+<text x="169" y="216" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">语音识别</text>
+<text x="169" y="253" fill="#c3e3df" font-size="21.5" font-weight="500" text-anchor="middle">录音 → 文字</text>
+<rect x="40" y="321" width="258" height="141" rx="18" fill="#15364b" stroke="#3d7b9a" stroke-width="1.8"/>
+<text x="169" y="355" fill="#96d6ff" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">CPU  /  OCR</text>
+<text x="169" y="401" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">面单识别</text>
+<text x="169" y="438" fill="#c3e3df" font-size="21.5" font-weight="500" text-anchor="middle">图像 → 文字</text>
+<path d="M298 207H334Q346 207 346 219V287Q346 299 358 299H380" fill="none" stroke="#7acdb7" stroke-width="3" marker-end="url(#normal)" stroke-linejoin="round"/>
+<path d="M298 392H334Q346 392 346 380V299" fill="none" stroke="#7acdb7" stroke-width="3" />
+<circle cx="346" cy="299" r="5" fill="#7acdb7"/>
+<rect x="388" y="228" width="242" height="141" rx="18" fill="#15423f" stroke="#459b89" stroke-width="1.8"/>
+<text x="509" y="262" fill="#86efc5" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">AGENT</text>
+<text x="509" y="308" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">核对证据</text>
+<text x="509" y="345" fill="#c3e3df" font-size="21.5" font-weight="500" text-anchor="middle">意图与单号冲突检查</text>
+<path d="M630 281H660Q673 281 673 268V220Q673 207 686 207H711" fill="none" stroke="#7acdb7" stroke-width="3" marker-end="url(#normal)" stroke-linejoin="round"/>
+<path d="M630 317H660Q673 317 673 330V379Q673 392 686 392H711" fill="none" stroke="#f5b36c" stroke-width="3" marker-end="url(#warning)" stroke-linejoin="round"/>
+<rect x="719" y="136" width="282" height="141" rx="18" fill="#174740" stroke="#68c6aa" stroke-width="1.8"/>
+<text x="860" y="170" fill="#86efc5" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">GPU  /  vLLM</text>
+<text x="860" y="216" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">文本模型分类</text>
+<text x="860" y="253" fill="#c3e3df" font-size="21.5" font-weight="500" text-anchor="middle">低风险 · Qwen + LoRA</text>
+<rect x="719" y="321" width="282" height="141" rx="18" fill="#47352c" stroke="#bc854e" stroke-width="1.8"/>
+<text x="860" y="355" fill="#ffbc7b" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">RULES</text>
+<text x="860" y="401" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">建议人工复核</text>
+<text x="860" y="438" fill="#c3e3df" font-size="21.5" font-weight="500" text-anchor="middle">退款或冲突 · 跳过模型</text>
+<path d="M1001 207H1036Q1048 207 1048 219V263Q1048 275 1060 275H1083" fill="none" stroke="#7acdb7" stroke-width="3" marker-end="url(#normal)" stroke-linejoin="round"/>
+<path d="M1001 392H1036Q1048 392 1048 380V335Q1048 323 1060 323H1083" fill="none" stroke="#f5b36c" stroke-width="3" marker-end="url(#warning)" stroke-linejoin="round"/>
+<rect x="1090" y="183" width="270" height="231" rx="18" fill="#163d41" stroke="#6cb49f" stroke-width="1.8"/>
+<text x="1225" y="222" fill="#86efc5" font-size="20" font-weight="650" text-anchor="middle" font-family="Consolas, Menlo, monospace">RESPONSE</text>
+<text x="1225" y="265" fill="#f6fffb" font-size="31" font-weight="700" text-anchor="middle">网关确认答复</text>
+<text x="1225" y="305" fill="#c3e3df" font-size="22" font-weight="500" text-anchor="middle">校验字段、选择模板</text>
+<path d="M1111 330H1339" fill="none" stroke="#36766e" stroke-width="1.8" />
+<text x="1225" y="368" fill="#f6fffb" font-size="24" font-weight="650" text-anchor="middle">文本或语音</text>
+<text x="1225" y="397" fill="#96d6ff" font-size="19" font-weight="600" text-anchor="middle" font-family="Consolas, Menlo, monospace">CPU  /  TTS</text>
+<text x="43" y="501" fill="#abd0d3" font-size="20" font-weight="400" >两路输入按需并行</text>
+<text x="1355" y="501" fill="#abd0d3" font-size="20" font-weight="400" text-anchor="end">模型给出建议，业务规则决定能否自动回复。</text>
+</svg>
